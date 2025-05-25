@@ -15,9 +15,12 @@ from .rfp import RFP
 from .ssd_neck import SSDNeck
 from .yolo_neck import YOLOV3Neck
 from .yolox_pafpn import YOLOXPAFPN
-
+from .cfpan import CFPAN
+from .improved_channel_mapper import ImprovedChannelMapper
+from .ct_resnet_ms_neckv66_subpixelv5 import CTResNetMSNeckv66_SPv5
 __all__ = [
     'FPN', 'BFP', 'ChannelMapper', 'HRFPN', 'NASFPN', 'FPN_CARAFE', 'PAFPN',
     'NASFCOS_FPN', 'RFP', 'YOLOV3Neck', 'FPG', 'DilatedEncoder',
-    'CTResNetNeck', 'SSDNeck', 'YOLOXPAFPN', 'DyHead'
+    'CTResNetNeck', 'SSDNeck', 'YOLOXPAFPN', 'DyHead', 'CFPAN', 'ImprovedChannelMapper',
+    'CTResNetMSNeckv66_SPv5'
 ]

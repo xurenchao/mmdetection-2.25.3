@@ -19,6 +19,10 @@ from .se_layer import DyReLU, SELayer
 from .transformer import (DetrTransformerDecoder, DetrTransformerDecoderLayer,
                           DynamicConv, PatchEmbed, Transformer, nchw_to_nlc,
                           nlc_to_nchw)
+from .co_transformer import (inverse_sigmoid, CoDeformableDetrTransformerDecoder, 
+                              CoDeformableDetrTransformer, build_MLP, DinoTransformerDecoder,
+                              CoDinoTransformer)
+from .query_denoising import (DnQueryGenerator, CdnQueryGenerator, build_dn_generator)
 
 __all__ = [
     'ResLayer', 'gaussian_radius', 'gen_gaussian_target',
@@ -30,5 +34,7 @@ __all__ = [
     'adaptive_avg_pool2d', 'AdaptiveAvgPool2d', 'PatchEmbed', 'nchw_to_nlc',
     'nlc_to_nchw', 'pvt_convert', 'sigmoid_geometric_mean',
     'preprocess_panoptic_gt', 'DyReLU',
-    'get_uncertain_point_coords_with_randomness', 'get_uncertainty'
+    'get_uncertain_point_coords_with_randomness', 'get_uncertainty',
+    'CoDeformableDetrTransformerDecoder', 'CoDeformableDetrTransformer',
+    'DinoTransformerDecoder', 'CoDinoTransformer'
 ]

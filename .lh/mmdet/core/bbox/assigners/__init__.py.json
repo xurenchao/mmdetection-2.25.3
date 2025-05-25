@@ -1,0 +1,22 @@
+{
+    "sourceFile": "mmdet/core/bbox/assigners/__init__.py",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 1,
+            "patches": [
+                {
+                    "date": 1746866825745,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1747037641174,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -13,10 +13,12 @@\n from .sim_ota_assigner import SimOTAAssigner\n from .task_aligned_assigner import TaskAlignedAssigner\n from .uniform_assigner import UniformAssigner\n from .dynamic_assigner import DynamicAssigner\n+from .ranking_assigner import RankingAssigner\n+\n __all__ = [\n     'BaseAssigner', 'MaxIoUAssigner', 'ApproxMaxIoUAssigner', 'AssignResult',\n     'PointAssigner', 'ATSSAssigner', 'CenterRegionAssigner', 'GridAssigner',\n     'HungarianAssigner', 'RegionAssigner', 'UniformAssigner', 'SimOTAAssigner',\n-    'TaskAlignedAssigner', 'MaskHungarianAssigner', 'DynamicAssigner'\n+    'TaskAlignedAssigner', 'MaskHungarianAssigner', 'DynamicAssigner', 'RankingAssigner'\n ]\n"
+                }
+            ],
+            "date": 1746866825745,
+            "name": "Commit-0",
+            "content": "# Copyright (c) OpenMMLab. All rights reserved.\nfrom .approx_max_iou_assigner import ApproxMaxIoUAssigner\nfrom .assign_result import AssignResult\nfrom .atss_assigner import ATSSAssigner\nfrom .base_assigner import BaseAssigner\nfrom .center_region_assigner import CenterRegionAssigner\nfrom .grid_assigner import GridAssigner\nfrom .hungarian_assigner import HungarianAssigner\nfrom .mask_hungarian_assigner import MaskHungarianAssigner\nfrom .max_iou_assigner import MaxIoUAssigner\nfrom .point_assigner import PointAssigner\nfrom .region_assigner import RegionAssigner\nfrom .sim_ota_assigner import SimOTAAssigner\nfrom .task_aligned_assigner import TaskAlignedAssigner\nfrom .uniform_assigner import UniformAssigner\nfrom .dynamic_assigner import DynamicAssigner\n__all__ = [\n    'BaseAssigner', 'MaxIoUAssigner', 'ApproxMaxIoUAssigner', 'AssignResult',\n    'PointAssigner', 'ATSSAssigner', 'CenterRegionAssigner', 'GridAssigner',\n    'HungarianAssigner', 'RegionAssigner', 'UniformAssigner', 'SimOTAAssigner',\n    'TaskAlignedAssigner', 'MaskHungarianAssigner', 'DynamicAssigner'\n]\n"
+        }
+    ]
+}

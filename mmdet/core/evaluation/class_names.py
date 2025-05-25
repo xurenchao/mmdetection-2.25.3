@@ -67,6 +67,11 @@ def imagenet_vid_classes():
 
 def coco_classes():
     return [
+        'Apical Periodontitis', 'Decay', 'Wisdom Tooth', 'Missing Tooth',
+        'Dental Filling', 'Root Canal Filling', 'Implant',
+        'Porcelain Crown', 'Ceramic Bridge'
+    ]
+    return [
         'person', 'bicycle', 'car', 'motorcycle', 'airplane', 'bus', 'train',
         'truck', 'boat', 'traffic_light', 'fire_hydrant', 'stop_sign',
         'parking_meter', 'bench', 'bird', 'cat', 'dog', 'horse', 'sheep',

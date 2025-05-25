@@ -1,0 +1,18 @@
+{
+    "sourceFile": "mmdet/core/bbox/iou_calculators/__init__.py",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 0,
+            "patches": [
+                {
+                    "date": 1746866886980,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                }
+            ],
+            "date": 1746866886980,
+            "name": "Commit-0",
+            "content": "# Copyright (c) OpenMMLab. All rights reserved.\nfrom .builder import build_iou_calculator\nfrom .iou2d_calculator import BboxOverlaps2D, bbox_overlaps\nfrom .metric_calculator import BboxDistanceMetric\n__all__ = ['build_iou_calculator', 'BboxOverlaps2D', 'bbox_overlaps', 'BboxDistanceMetric']\n"
+        }
+    ]
+}

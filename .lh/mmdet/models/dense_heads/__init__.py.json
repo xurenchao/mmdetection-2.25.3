@@ -1,0 +1,22 @@
+{
+    "sourceFile": "mmdet/models/dense_heads/__init__.py",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 1,
+            "patches": [
+                {
+                    "date": 1746867414490,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1746867468861,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -56,6 +56,7 @@\n     'CascadeRPNHead', 'EmbeddingRPNHead', 'LDHead', 'AutoAssignHead',\n     'DETRHead', 'YOLOFHead', 'DeformableDETRHead', 'SOLOHead',\n     'DecoupledSOLOHead', 'CenterNetHead', 'YOLOXHead',\n     'DecoupledSOLOLightHead', 'LADHead', 'TOODHead', 'MaskFormerHead',\n-    'Mask2FormerHead', 'SOLOV2Head', 'DDODHead'\n+    'Mask2FormerHead', 'SOLOV2Head', 'DDODHead', 'CoATSSHead',\n+    'CoDeformDETRHead', 'CoDINOHead', 'CoStandardRoIHead'\n ]\n"
+                }
+            ],
+            "date": 1746867414490,
+            "name": "Commit-0",
+            "content": "# Copyright (c) OpenMMLab. All rights reserved.\nfrom .anchor_free_head import AnchorFreeHead\nfrom .anchor_head import AnchorHead\nfrom .atss_head import ATSSHead\nfrom .autoassign_head import AutoAssignHead\nfrom .cascade_rpn_head import CascadeRPNHead, StageCascadeRPNHead\nfrom .centernet_head import CenterNetHead\nfrom .centripetal_head import CentripetalHead\nfrom .corner_head import CornerHead\nfrom .ddod_head import DDODHead\nfrom .deformable_detr_head import DeformableDETRHead\nfrom .detr_head import DETRHead\nfrom .embedding_rpn_head import EmbeddingRPNHead\nfrom .fcos_head import FCOSHead\nfrom .fovea_head import FoveaHead\nfrom .free_anchor_retina_head import FreeAnchorRetinaHead\nfrom .fsaf_head import FSAFHead\nfrom .ga_retina_head import GARetinaHead\nfrom .ga_rpn_head import GARPNHead\nfrom .gfl_head import GFLHead\nfrom .guided_anchor_head import FeatureAdaption, GuidedAnchorHead\nfrom .lad_head import LADHead\nfrom .ld_head import LDHead\nfrom .mask2former_head import Mask2FormerHead\nfrom .maskformer_head import MaskFormerHead\nfrom .nasfcos_head import NASFCOSHead\nfrom .paa_head import PAAHead\nfrom .pisa_retinanet_head import PISARetinaHead\nfrom .pisa_ssd_head import PISASSDHead\nfrom .reppoints_head import RepPointsHead\nfrom .retina_head import RetinaHead\nfrom .retina_sepbn_head import RetinaSepBNHead\nfrom .rpn_head import RPNHead\nfrom .sabl_retina_head import SABLRetinaHead\nfrom .solo_head import DecoupledSOLOHead, DecoupledSOLOLightHead, SOLOHead\nfrom .solov2_head import SOLOV2Head\nfrom .ssd_head import SSDHead\nfrom .tood_head import TOODHead\nfrom .vfnet_head import VFNetHead\nfrom .yolact_head import YOLACTHead, YOLACTProtonet, YOLACTSegmHead\nfrom .yolo_head import YOLOV3Head\nfrom .yolof_head import YOLOFHead\nfrom .yolox_head import YOLOXHead\nfrom .co_atss_head import CoATSSHead\nfrom .co_deformable_detr_head import CoDeformDETRHead\nfrom .co_dino_head import CoDINOHead\nfrom .co_roi_head import CoStandardRoIHead\n__all__ = [\n    'AnchorFreeHead', 'AnchorHead', 'GuidedAnchorHead', 'FeatureAdaption',\n    'RPNHead', 'GARPNHead', 'RetinaHead', 'RetinaSepBNHead', 'GARetinaHead',\n    'SSDHead', 'FCOSHead', 'RepPointsHead', 'FoveaHead',\n    'FreeAnchorRetinaHead', 'ATSSHead', 'FSAFHead', 'NASFCOSHead',\n    'PISARetinaHead', 'PISASSDHead', 'GFLHead', 'CornerHead', 'YOLACTHead',\n    'YOLACTSegmHead', 'YOLACTProtonet', 'YOLOV3Head', 'PAAHead',\n    'SABLRetinaHead', 'CentripetalHead', 'VFNetHead', 'StageCascadeRPNHead',\n    'CascadeRPNHead', 'EmbeddingRPNHead', 'LDHead', 'AutoAssignHead',\n    'DETRHead', 'YOLOFHead', 'DeformableDETRHead', 'SOLOHead',\n    'DecoupledSOLOHead', 'CenterNetHead', 'YOLOXHead',\n    'DecoupledSOLOLightHead', 'LADHead', 'TOODHead', 'MaskFormerHead',\n    'Mask2FormerHead', 'SOLOV2Head', 'DDODHead'\n]\n"
+        }
+    ]
+}
