@@ -56,8 +56,16 @@ def test_build_from_config():
     print('test_build_from_config OK')
 
 
+def test_video_autoassign_registration():
+    """VideoAutoAssign must be registered and subclass VideoRetinaNet."""
+    from mmdet.models.detectors import VideoAutoAssign, VideoRetinaNet
+    assert issubclass(VideoAutoAssign, VideoRetinaNet)
+    print('test_video_autoassign_registration OK')
+
+
 if __name__ == '__main__':
     test_global_feature_head()
     test_temporal_fusion()
     test_build_from_config()
+    test_video_autoassign_registration()
     print('All smoke tests passed.')

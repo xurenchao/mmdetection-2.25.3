@@ -74,8 +74,25 @@ python tools/test_video.py \
 python tests/test_video_detector.py
 ```
 
+## AutoAssign 版本
+
+工程内已包含 AutoAssign（可微标签分配）实现。把时序融合套用到 AutoAssign 只需把检测头换成 `AutoAssignHead`——`VideoRetinaNet` 的训练/测试路径对检测头是通用的（`BaseDenseHead.forward_train` 会把 `self(x)` 的全部输出透传给 `loss`，`AutoAssignHead` 的 `(cls_scores, bbox_preds, objectnesses)` 三输出正好匹配其 `loss`），因此新增了一个专用类型 `VideoAutoAssign`（`mmdet/models/detectors/video_autoassign.py`，继承 `VideoRetinaNet`，仅换注册名）。
+
+配置与设计保持一致（Caffe 预训练 backbone、FPN Caffe2Xavier、GIoU loss、12 epoch step 学习率）：
+
+- `configs/video_autoassign/video_autoassign_r50_fpn.py`（模型）
+- `configs/video_autoassign/video_autoassign_r50_fpn_1x.py`（完整训练，帧对数据集）
+
+```bash
+python tools/train.py configs/video_autoassign/video_autoassign_r50_fpn_1x.py
+python tools/test_video.py \
+    configs/video_autoassign/video_autoassign_r50_fpn.py \
+    checkpoints/video_autoassign.pth \
+    --frames-dir data/video/test/seq1 --out results.pkl
+```
+
 ## 备注
 
 - 目前环境未安装 torch/mmcv（按用户要求暂不安装），代码已通过 `py_compile` 语法检查。
 - `GlobalFeatureHead` 的辅助多标签损失权重可在配置里用 `loss_weight` 调整（默认 0.1）；设为 0 即只保留特征、不施加语义监督。
-- 该模块对单阶段/两阶段检测头通用：把 `VideoRetinaNet` 中的 `bbox_head` 换成任意检测 head、`neck` 换成任意 neck 即可，时序融合与整图描述部分不变。
+- 该模块对单阶段/两阶段检测头通用：把 `VideoRetinaNet` 中的 `bbox_head` 换成任意检测 head、`neck` 换成任意 neck 即可，时序融合与整图描述部分不变（AutoAssign 版本即为例证）。
